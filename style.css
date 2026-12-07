@@ -59,3 +59,51 @@ nav a.activo {
     color: #1293d4;
     font-weight: bold;
 }
+.boletin {
+  background-color: #24282b; 
+  color: #ffffff;            /* Texto blanco */
+  padding: 20px 10%;        
+  display: flex;          
+  justify-content: space-between; 
+  align-items: center;     
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.boletin h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.boletin form {
+  display: flex;
+  gap: 6px;
+}
+
+.boletin input[type="email"] {
+  width: 260px;        
+  padding: 10px 12px;        
+  border: none;              
+  font-size: 0.9rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.boletin button {
+  background-color: #e8491d; /* Color naranja exacto */
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;      
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boletin button:hover {
+  background-color: #cf3d14;
+}
+
+  .boletin input[type="email"] {
+    width: 100%;
+  }
+
