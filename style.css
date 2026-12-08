@@ -9,6 +9,9 @@
     line-height: 1.4;
     color: #24282b;
     background-color: #f4f4f4;
+    min-height: 100vh;
+  display: flex;
+  flex-direction: column;
     }
 
 .contenedor{
@@ -61,7 +64,7 @@ nav a.activo {
 }
 .boletin {
   background-color: #24282b; 
-  color: #ffffff;            /* Texto blanco */
+  color: #ffffff;            
   padding: 20px 10%;        
   display: flex;          
   justify-content: space-between; 
@@ -90,7 +93,7 @@ nav a.activo {
 }
 
 .boletin button {
-  background-color: #e8491d; /* Color naranja exacto */
+  background-color: #e8491d; 
   color: #ffffff;
   border: none;
   padding: 10px 20px;      
@@ -104,6 +107,17 @@ nav a.activo {
 }
 
   .boletin input[type="email"] {
-    width: 100%;
+    width: 100%; 
+  } 
+  footer,.principal{
+    margin-top: auto;
+  }.piepagina{
+    background-color: #1293d4;
+  color: #ffffff;
+  width: 100%;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
   }
-
