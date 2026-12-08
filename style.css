@@ -1,52 +1,53 @@
-*{
+/* ===== General ===== */
+* {
     box-sizing: border-box;
     margin: 0;
-    padding: 0;}
+    padding: 0;
+}
 
-    body {
+body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     line-height: 1.4;
     color: #24282b;
     background-color: #f4f4f4;
-    min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  padding-bottom: 80px ;
-    }
-
-.contenedor{
-  width: 90%;
-  max-width: 1080px;     
-  margin: 0 auto;
-
 }
-    
-    header{
+
+.contenedor {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* ===== Encabezado ===== */
+header {
     height: 105px;
     background-color: #24282b;
     border-bottom: 5px solid #1293d4;
     color: #ffffff;
-    }
+}
 
-    header .contenedor,
-    .boletin .contenedor {
+header .contenedor,
+.boletin .contenedor {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-    header .contenedor {
+
+header .contenedor {
     height: 100%;
 }
+
 header h1 {
     font-size: 32px;
     font-weight: bold;
 }
+
 .azul {
     color: #1293d4;
 }
 
-   nav ul {
+nav ul {
     list-style: none;
     display: flex;
     gap: 40px;
@@ -63,87 +64,182 @@ nav a.activo {
     color: #1293d4;
     font-weight: bold;
 }
+
+/* ===== Portada ===== */
+.portada {
+    height: 400px;
+    background-image:
+        linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
+        url("images/cabecera.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.portada h2 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.portada p {
+    font-size: 20px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* ===== Boletín ===== */
 .boletin {
-  background-color: #24282b; 
-  color: #ffffff;            
-  padding: 20px 10%;        
-  display: flex;          
-  justify-content: space-between; 
-  align-items: center;     
-  font-family: Arial, Helvetica, sans-serif;
+    background-color: #24282b;
+    color: #ffffff;
+    padding: 25px 0;
 }
 
 .boletin h2 {
-  margin: 0;
-  font-size: 1.3rem;
-  font-weight: bold;
-  margin-left: 40px ;
+    font-size: 22px;
+    font-weight: bold;
 }
 
 .boletin form {
-  display: flex;
-  gap: 6px;
+    display: flex;
+    gap: 6px;
 }
 
-.boletin input[type="email"] {
-  width: 260px;        
-  padding: 10px 12px;        
-  border: none;              
-  font-size: 0.9rem;
-  outline: none;
-  box-sizing: border-box;
+.boletin form input[type="email"] {
+    display: block;
+    width: 260px;
+    height: 38px;
+    max-height: none;
+    padding: 0 10px;
+    margin-bottom: 0;
+    border: 1px solid #cccccc;
+    font-size: 14px;
 }
 
-.boletin button {
-  background-color: #e8491d; 
-  color: #ffffff;
-  border: none;
-  padding: 10px 20px;      
-  font-size: 0.9rem;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
+.boletin form input[type="submit"] {
+    display: block;
+    width: auto;
+    height: 38px;
+    max-height: none;
+    padding: 0 20px;
+    margin-bottom: 0;
+    border: none;
+    background-color: #e8491d;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
 }
 
-.boletin button:hover {
-  background-color: #461204;
+/* ===== Columnas de Inicio ===== */
+.columnas {
+    padding: 30px 0 45px;
 }
 
-  .boletin input[type="email"] {
-    width: 100%; 
-  } 
-  footer,.principal{
-    margin-top: auto;
-  }.piepagina{
-    position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: #1293d4; 
-  color: #ffffff;
-  text-align: center;
-  padding: 20px 0;
-  z-index: 100;}
-  main {
+.columnas .contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+.columnas img {
+    display: block;
+    width: 90px;
+    margin: 0 auto 20px;
+}
+
+.columnas h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* ===== Nosotros ===== */
+.principal {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 20px 0 30px;
+}
+
+.principal .contenido {
+    flex: 1;
+}
+
+.principal .contenido h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.principal .contenido p {
+    margin-bottom: 15px;
+}
+
+.principal .contenido p.destacado {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.principal .contenido img {
+    display: block;
+    width: 100%;
+}
+
+.principal aside {
+    width: 320px;
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+.principal aside h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* ===== Pie de página ===== */
+.piepagina {
+    background-color: #1293d4;
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 0;
+    font-size: 15px;
+}
+
+/* ===== Servicios y Contacto (estilos de Genderson) ===== */
+main {
   width: 90%;
   max-width: 1080px;
   margin: 25px auto;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 30px;} 
+  gap: 30px;
+}
 
-  .servicios{
-    width: 65%;
-  
-  }.servicios h2{
-    font-size: 20px;
-    margin: bottom 15px; 
-  } 
-  .servicios article {
+.servicios {
+  width: 65%;
+}
+
+.servicios h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.servicios article {
   background-color: #e6e6e6;
   border: 1px solid #cccccc;
   padding: 25px 20px;
-  margin-bottom: 10px;} 
+  margin-bottom: 10px;
+}
 
 .servicios article h3 {
   font-size: 17px;
@@ -156,8 +252,10 @@ nav a.activo {
 }
 
 .servicios article p:last-child {
-  margin-bottom: 0;}
-  .lateral {
+  margin-bottom: 0;
+}
+
+.lateral {
   width: 32%;
   margin-top: 38px;
 }
@@ -176,31 +274,42 @@ nav a.activo {
 .caja-oscura p {
   font-size: 14px;
   line-height: 1.5;
-}.cuestionario{
+}
+
+.cuestionario {
   width: 65%;
 }
-form h2{
-font-size: 20px ;
-margin-bottom: 15px;
-}form input{
+
+form h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+form input {
   display: flex;
-  justify-content:flex-start;
+  justify-content: flex-start;
   width: 100%;
   padding: 10px;
-  max-height: 30px; ;
-border: 1px solid #cccccc;
-margin-bottom: 10px;} 
-form textarea{
-height: 150px;
-width:100%;
-}.img{
+  max-height: 30px;
+  border: 1px solid #cccccc;
+  margin-bottom: 10px;
+}
+
+form textarea {
+  height: 150px;
+  width: 100%;
+}
+
+.img {
   height: 100%;
   width: 100%;
-}form button{
+}
+
+form button {
   height: 35px;
   width: 100%;
   color: #cccccc;
-  background-color: #e8491d; 
+  background-color: #e8491d;
   border: none;
- font: size 0.9em; ; 
+  font-size: 0.9em;
 }
