@@ -119,5 +119,58 @@ nav a.activo {
   display: flex;
   justify-content: center;
   align-items: center;
+  font-size: 14px;}
+  main {
+  width: 90%;
+  max-width: 1080px;
+  margin: 25px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;} 
+
+  .servicios{
+    width: 65%;
+  
+  }.servicios h2{
+    font-size: 20px;
+    margin: bottom 15px; 
+  } 
+  .servicios article {
+  background-color: #e6e6e6;
+  border: 1px solid #cccccc;
+  padding: 25px 20px;
+  margin-bottom: 10px;} 
+
+.servicios article h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.servicios article p {
   font-size: 14px;
-  }
+  margin-bottom: 12px;
+}
+
+.servicios article p:last-child {
+  margin-bottom: 0;}
+  .lateral {
+  width: 32%;
+  margin-top: 38px;
+}
+
+.caja-oscura {
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 25px 20px;
+}
+
+.caja-oscura h3 {
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.caja-oscura p {
+  font-size: 14px;
+  line-height: 1.5;
+}
