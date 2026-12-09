@@ -93,6 +93,7 @@ nav a.activo {
   margin: 0 auto;
 }
 
+/* ===== Boletín ===== */
 .boletin {
   background-color: #24282b;
   color: #ffffff;
@@ -178,50 +179,70 @@ nav a.activo {
 
 /* ===== Nosotros ===== */
 .principal {
-  display: flex;
-  align-items: flex-start;
-  gap: 50px;
-  padding: 20px 0 30px;
-  margin-top: auto;
+  padding: 28px 0 45px;
 }
 
-.principal .contenido {
-  flex: 1;
+.principal main {
+  width: 100%;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 65% 31%;
+  justify-content: space-between;
+  align-items: start;
 }
 
-.principal .contenido h2 {
-  font-size: 18px;
+.principal main h2,
+.principal main p,
+.principal main img {
+  grid-column: 1;
+}
+
+.principal main h2 {
+  font-size: 19px;
   font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.principal main p {
+  font-size: 14.5px;
+  line-height: 1.55;
   margin-bottom: 18px;
 }
 
-.principal .contenido p {
+.principal main p.destacado {
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 22px 20px;
+  margin-bottom: 18px;
+}
+
+.principal main img {
+  display: block;
+  width: 100%;
+  height: 215px;
+  object-fit: cover;
+}
+
+.principal main aside {
+  grid-column: 2;
+  grid-row: 1 / span 4;
+  width: 100%;
+  margin-top: 36px;
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 25px 20px 30px;
+}
+
+.principal main aside h3 {
+  font-size: 17px;
+  font-weight: bold;
   margin-bottom: 15px;
 }
 
-.principal .contenido p.destacado {
-  background-color: #35424a;
-  color: #ffffff;
-  padding: 15px;
-  margin-bottom: 10px;
-}
-
-.principal .contenido img {
-  display: block;
-  width: 100%;
-}
-
-.principal aside {
-  width: 320px;
-  background-color: #35424a;
-  color: #ffffff;
-  padding: 30px 15px;
-}
-
-.principal aside h3 {
-  font-size: 18px;
-  font-weight: bold;
-  margin-bottom: 18px;
+.principal main aside p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin-bottom: 0;
 }
 
 /* ===== Servicios y Contacto ===== */
@@ -325,6 +346,7 @@ form h2 {
   font-size: 0.9em;
 }
 
+/* ===== Pie de página ===== */
 footer {
   margin-top: auto;
 }
