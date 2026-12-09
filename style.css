@@ -1,223 +1,231 @@
-/* ===== General ===== */
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    line-height: 1.4;
-    color: #24282b;
-    background-color: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background-color: #f4f4f4;
+  padding-bottom: 70px;
 }
 
-.contenedor {
-    width: 90%;
-    max-width: 1080px;
-    margin: 0 auto;
+.contenedor,
+main {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
 }
 
 /* ===== Encabezado ===== */
 header {
-    height: 105px;
-    background-color: #24282b;
-    border-bottom: 5px solid #1293d4;
-    color: #ffffff;
+  height: 105px;
+  background-color: #24282b;
+  border-bottom: 5px solid #1293d4;
+  color: #ffffff;
 }
 
 header .contenedor,
 .boletin .contenedor {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 header .contenedor {
-    height: 100%;
+  height: 100%;
 }
 
 header h1 {
-    font-size: 32px;
-    font-weight: bold;
+  font-size: 32px;
+  font-weight: bold;
 }
 
 .azul {
-    color: #1293d4;
+  color: #1293d4;
 }
 
 nav ul {
-    list-style: none;
-    display: flex;
-    gap: 40px;
+  list-style: none;
+  display: flex;
+  gap: 40px;
 }
 
 nav a {
-    color: #ffffff;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-weight: normal;
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: normal;
 }
 
 nav a.activo {
-    color: #1293d4;
-    font-weight: bold;
+  color: #1293d4;
+  font-weight: bold;
 }
 
 /* ===== Portada ===== */
 .portada {
-    height: 400px;
-    background-image:
-        linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
-        url("images/cabecera.jpg");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #ffffff;
+  height: 400px;
+  background-image:
+    linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
+    url("images/cabecera.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
 }
 
 .portada h2 {
-    font-size: 55px;
-    font-weight: bold;
-    margin-bottom: 16px;
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 16px;
 }
 
 .portada p {
-    font-size: 20px;
-    max-width: 760px;
-    margin: 0 auto;
+  font-size: 20px;
+  max-width: 760px;
+  margin: 0 auto;
 }
 
-/* ===== Boletín ===== */
 .boletin {
-    background-color: #24282b;
-    color: #ffffff;
-    padding: 25px 0;
+  background-color: #24282b;
+  color: #ffffff;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boletin .contenedor {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .boletin h2 {
-    font-size: 22px;
-    font-weight: bold;
+  font-size: 22px;
+  font-weight: bold;
 }
 
 .boletin form {
-    display: flex;
-    gap: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.boletin form input[type="email"] {
-    display: block;
-    width: 260px;
-    height: 38px;
-    max-height: none;
-    padding: 0 10px;
-    margin-bottom: 0;
-    border: 1px solid #cccccc;
-    font-size: 14px;
+.boletin input[type="email"],
+.boletin input[type="submit"],
+.boletin button {
+  height: 38px;
+  max-height: none;
+  margin-bottom: 0;
+  font-size: 14px;
 }
 
-.boletin form input[type="submit"] {
-    display: block;
-    width: auto;
-    height: 38px;
-    max-height: none;
-    padding: 0 20px;
-    margin-bottom: 0;
-    border: none;
-    background-color: #e8491d;
-    color: #ffffff;
-    font-size: 14px;
-    cursor: pointer;
+.boletin input[type="email"] {
+  width: 260px;
+  padding: 0 12px;
+  border: 1px solid #cccccc;
+  outline: none;
+}
+
+.boletin input[type="submit"],
+.boletin button {
+  width: auto;
+  padding: 0 20px;
+  border: none;
+  background-color: #e8491d;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boletin input[type="submit"]:hover,
+.boletin button:hover {
+  background-color: #461204;
 }
 
 /* ===== Columnas de Inicio ===== */
 .columnas {
-    padding: 30px 0 45px;
+  padding: 30px 0 45px;
 }
 
 .columnas .contenedor {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-    text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
 }
 
 .columnas img {
-    display: block;
-    width: 90px;
-    margin: 0 auto 20px;
+  display: block;
+  width: 90px;
+  margin: 0 auto 20px;
 }
 
 .columnas h3 {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
 }
 
 /* ===== Nosotros ===== */
 .principal {
-    display: flex;
-    align-items: flex-start;
-    gap: 50px;
-    padding: 20px 0 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 20px 0 30px;
+  margin-top: auto;
 }
 
 .principal .contenido {
-    flex: 1;
+  flex: 1;
 }
 
 .principal .contenido h2 {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
 }
 
 .principal .contenido p {
-    margin-bottom: 15px;
+  margin-bottom: 15px;
 }
 
 .principal .contenido p.destacado {
-    background-color: #35424a;
-    color: #ffffff;
-    padding: 15px;
-    margin-bottom: 10px;
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 15px;
+  margin-bottom: 10px;
 }
 
 .principal .contenido img {
-    display: block;
-    width: 100%;
+  display: block;
+  width: 100%;
 }
 
 .principal aside {
-    width: 320px;
-    background-color: #35424a;
-    color: #ffffff;
-    padding: 30px 15px;
+  width: 320px;
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 30px 15px;
 }
 
 .principal aside h3 {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
 }
 
-/* ===== Pie de página ===== */
-.piepagina {
-    background-color: #1293d4;
-    color: #ffffff;
-    text-align: center;
-    padding: 32px 0;
-    font-size: 15px;
-}
-
-/* ===== Servicios y Contacto (estilos de Genderson) ===== */
+/* ===== Servicios y Contacto ===== */
 main {
-  width: 90%;
-  max-width: 1080px;
   margin: 25px auto;
   display: flex;
   justify-content: space-between;
@@ -225,29 +233,40 @@ main {
   gap: 30px;
 }
 
-.servicios {
+.servicios,
+.cuestionario {
   width: 65%;
 }
 
-.servicios h2 {
+.servicios h2,
+form h2 {
   font-size: 20px;
   margin-bottom: 15px;
+}
+
+.servicios article,
+.caja-oscura {
+  padding: 25px 20px;
 }
 
 .servicios article {
   background-color: #e6e6e6;
   border: 1px solid #cccccc;
-  padding: 25px 20px;
   margin-bottom: 10px;
 }
 
-.servicios article h3 {
+.servicios article h3,
+.caja-oscura h3 {
   font-size: 17px;
   margin-bottom: 12px;
 }
 
-.servicios article p {
+.servicios article p,
+.caja-oscura p {
   font-size: 14px;
+}
+
+.servicios article p {
   margin-bottom: 12px;
 }
 
@@ -263,53 +282,62 @@ main {
 .caja-oscura {
   background-color: #35424a;
   color: #ffffff;
-  padding: 25px 20px;
-}
-
-.caja-oscura h3 {
-  font-size: 17px;
-  margin-bottom: 15px;
 }
 
 .caja-oscura p {
-  font-size: 14px;
   line-height: 1.5;
 }
 
-.cuestionario {
-  width: 65%;
-}
-
-form h2 {
-  font-size: 20px;
-  margin-bottom: 15px;
-}
-
-form input {
-  display: flex;
-  justify-content: flex-start;
+.cuestionario input,
+.cuestionario textarea,
+.img {
   width: 100%;
+}
+
+.cuestionario input {
   padding: 10px;
-  max-height: 30px;
+  height: 35px;
   border: 1px solid #cccccc;
   margin-bottom: 10px;
 }
 
-form textarea {
+.cuestionario textarea {
   height: 150px;
-  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  margin-bottom: 10px;
 }
 
 .img {
   height: 100%;
-  width: 100%;
 }
 
-form button {
-  height: 35px;
+.cuestionario button {
   width: 100%;
-  color: #cccccc;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
   background-color: #e8491d;
+  color: #ffffff;
   border: none;
   font-size: 0.9em;
+}
+
+footer {
+  margin-top: auto;
+}
+
+.piepagina {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1293d4;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 15px;
+  z-index: 100;
 }
